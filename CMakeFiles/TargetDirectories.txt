@@ -1,0 +1,3 @@
+C:/Users/Mat/Downloads/VA3/3C-Contornos_vertices/CMakeFiles/filtro_sobel.dir
+C:/Users/Mat/Downloads/VA3/3C-Contornos_vertices/CMakeFiles/edit_cache.dir
+C:/Users/Mat/Downloads/VA3/3C-Contornos_vertices/CMakeFiles/rebuild_cache.dir
