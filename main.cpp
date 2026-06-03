@@ -2,7 +2,9 @@
 #include <filesystem>
 #include <vector>
 #include <opencv2/opencv.hpp>
-
+//14: Código de cadena, número de forma
+//17: Aproximación poligonal
+//19: Factor de esquinas
 namespace fs = std::filesystem;
 
 // Carga la matriz en blanco y negro resultante del Otsu
@@ -199,6 +201,6 @@ int main() {
 
     ejecutarMotorContornos(binaria);
 
-    std::cout << "Procesamiento de la Agrupacion C finalizado." << std::endl;
+    std::cout << "Procesamiento finalizado." << std::endl;
     return 0;
 }
